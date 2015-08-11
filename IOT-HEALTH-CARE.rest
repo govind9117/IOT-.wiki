@@ -1,0 +1,36 @@
+The Next Generation is all about Wearable technology which is specifically focusses on health line. 
+All these Wearable gadgets have been provided with sensors, which transmits your health status  to the health service provided and reverts back with alerts and messages. 
+How this Wearable device communicates to Health care center? To understand let us  understand the Health care industry.
+Health care industry has been categorized as per the following.
+	Hospitals
+	Pharmaceuticals
+	Diagnostics
+	Medical Equipment’s
+	Health insurances
+	Biotechnology
+	Life sciences
+	Nursing
+	Emergency and paramedical Services.
+The reason why the above categories were highlighted is to integrate each other and figure out how far IOT technology can be implemented. 
+Hospitals
+The hospital is a centralized location where, the patients, Diagnostics services, insurance services, Pharmaceuticals and medical equipment come into place, where it requires an integrated system to manage, operate and control to facilitate the a quality health care to the Inpatients and out patients. 
+The question is how these services can be integrated each other. Before answer, let us understand the following are the setbacks or issue in Hospital Managements.
+
+
+1.	Managing In patience and satisfying there requirements 
+2.	Facilitating quality Health  services.
+3.	A quality Diagnostic facility
+4.	A quality outpatient care. 
+5.	Record monitoring and control. 
+6.	Facilitating Doctors consultation on and need basis. 
+7.	Attending Emergency cases. 
+As said earlier, the next level of Technology on health care is wearable’s, the wearable’s has hundreds of super sensor, which senses the health status of a human. Egg. A hospital can offer a wearable wrist band and will be connected to Hospital owned cloud platform where the hospital pics up a complete health status from the wrist band . 
+To elaborate further the following are few examples
+1.	The heartbeat , sugar levels, body temperature is monitored with a wearable device (eg.Wrist band) connected to smart phone application and then transferred to the Cloud , there after the cloud will analyse the data as per the cloud analytic module and reverts back in terms of Alert and messages to the User (Patient) automatically. If the level are alarming a doctor/ attender will review the Health status on his smart phone which is already connected to cloud and alert the Patient with first aid and quick arrangement of Ambulance. 
+2.	If the user is met with an accident the wearable device will immediately communicate to the Emergency and paramedical service provider, with the health status and location through GPS enabled Smart phone. Within no time the ambulance arrives and gets the User. This facilities the security of life. 
+3.	Insurance Authorities , monitories the health status remotely for inpatient and pass the bills based on the reports available on their smart phones. 
+4.	As per the Doctors advice the prescribed  medicine is transferred to the pharmacy and pharmacy will deliver the Medicine on your doors step. 
+5.	The Smart Wrist band communicates automatically with medical equipment’s for User identity for generating the reports eg. The x-ray device is embedded with program to pick the User data and transfers with report to the cloud where the reports are stored and can be viewed by User(patient), by doctor and by Insurance authority in their smart devices, instantly. Here you need not to wait for reports for longer hours. 
+6.	The appointments  were fixed with the doctor with User smart phone application with confirmed date and time.
+7.	The Hospital is managed with huge patient data on there centralized cloud system , where for life science, government research analyst can access the data for studying and researching  to formulate New Health policy, New medicine etc. which would be beneficial back to the human. 
+  
